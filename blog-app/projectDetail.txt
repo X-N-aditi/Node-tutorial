@@ -1,0 +1,61 @@
+Blog-App
+    |
+    |--------------- Frontend
+    |--------------- Backend
+
+
+Frontend
+=============
+
+1. React 
+2. downloaded modules 
+    a. React
+    b. react-router-dom
+    c. navigate
+    d. vite
+    e. axios
+
+3. structure
+-------------
+
+src
+ |-------------pages
+ |               |--------auth
+ |               |          |--------- login.jsx
+ |               |          |--------- register.jsx
+ |               |
+ |               |-------- home 
+ |                          |--------- home.jsx  
+ |
+ |------------services
+                |-------api.jsx
+
+running command "npm run dev" 
+
+
+Backend
+===========
+
+1. Node
+2. init folder 
+3. required modules
+    a. express
+    b. mysql2
+    c. cors
+    d. dotenv
+
+4. structure
+-------------
+
+Backend
+    |----------------------- .env    (database credential)
+    |----------------------- server.js (for server setup)
+    |----------------------- db.js (for db connection establish and mysql queries)
+    |-----------------------controller
+    |                           |--------------authController.js(for business logic of function ex: login)
+    |----------------------- routes
+    |                           |-------------- authRoutes.js (defining  routes or url)
+    |----------------------- middleware
+    |                           |-------------- authMiddleware.js   (secure function for checkin authorization)
+    package.json
+    package-lock.json
